@@ -1,6 +1,4 @@
-First for all you need download and install Qt 5.7.0.
-
-# Building on windows (Qt Creator) : 
+WARNING : YOU NEED INSTALL QT 5.7.0 FOR BUILD SOLUTION
 
 1. Open FireNET.pro
 
