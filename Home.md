@@ -1,7 +1,7 @@
 Welcome to the FireNET wiki!
 
 # Building
-***
+
 **Windows**
 
 [Qt Creator](https://github.com/afrostalin/FireNET/wiki/Building-on-Windows-(QT-Creator))
@@ -13,6 +13,7 @@ Welcome to the FireNET wiki!
 Qt Creator
 
 # Using
-***
-## Windows
-## Linux
+
+**Windows**
+
+**Linux**
