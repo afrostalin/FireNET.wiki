@@ -33,5 +33,9 @@
 
 * Rebuild your CryGameSDK project
 
+* Go to `FireNET\3rd\bin\windows\cryengine_fix` and copy with replace all dlls to `CryEngine/bin/win_x64` folder
+
+![](https://pp.vk.me/c626431/v626431187/2dc78/tL4G3gDh6mI.jpg)
+
 
 
