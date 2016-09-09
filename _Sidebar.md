@@ -13,6 +13,8 @@
 
 **1.3. Other**
 
+* [Console variables and commands](https://github.com/afrostalin/FireNET/wiki/%5BFireNET%5D-Console-variables-and-commands)
+
 # CryEngine Module
 
 **2.1. Building**
