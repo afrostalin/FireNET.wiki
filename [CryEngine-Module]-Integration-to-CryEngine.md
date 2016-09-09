@@ -29,5 +29,9 @@
 
 * Find void `CGame::RegisterGameFlownodes()` functions add add `pPluginLoader->pRegisterFlowNodes();`
 
+![](https://pp.vk.me/c626431/v626431187/2dc6b/Y_ZOdaaCQaU.jpg)
+
 * Rebuild your CryGameSDK project
+
+
 
