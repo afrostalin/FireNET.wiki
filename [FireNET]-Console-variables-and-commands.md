@@ -10,3 +10,12 @@
 * `sv_maxservers = 100` - set maximum game servers connections to master server
 * `sv_maxthread = 4` - set maximun thread count (Physical CPU count)
 
+# Server commands (can use in server input panel or remote admin panel)
+* status - get full server status
+* send_global_message "Hello, players!!!" - send message to all connected players
+* send_console_command "r_displayinfo 1" - send console command to all connected players
+* players - get players list
+* servers - get game server list
+* restart - restart server
+* quit - shutdown server
+
