@@ -1,0 +1,1 @@
+Console vars and commands (CryEngine)
