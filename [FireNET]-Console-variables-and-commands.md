@@ -1,6 +1,6 @@
-# Server variables (sets in server.cfg)
+# Server variables (sets in `server.cfg`)
 
-* `sv_ip = 127.0.0.1` - set server ip address (WARNING : YOU NEED UPDATE YOU SSL KEY FOR THIS OPERATION)
+* `sv_ip = 127.0.0.1` - set server ip address (**WARNING : YOU NEED UPDATE YOU SSL KEY FOR THIS OPERATION**)
 * `sv_port = 3322` - set server port 
 * `sv_admin = admin` - set administator login for remote administration
 * `sv_password = qwerty` - set password for remote administration
