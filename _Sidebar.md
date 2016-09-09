@@ -1,6 +1,6 @@
-* [Home](https://github.com/afrostalin/FireNET/wiki)
-
 # FireNET 
+
+* [Home](https://github.com/afrostalin/FireNET/wiki)
 
 **1.1. Building** 
 
