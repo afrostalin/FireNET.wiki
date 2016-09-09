@@ -37,5 +37,9 @@
 
 ![](https://pp.vk.me/c626431/v626431187/2dc78/tL4G3gDh6mI.jpg)
 
+* Go to `FireNET\bin\WIN64\_modules\cryengine\release` and copy Online.dll to you bin folder (example GameSDK/bin/win_x64)
 
+![](https://pp.vk.me/c626431/v626431187/2dc80/oO9SfpG5unk.jpg)
+
+* Now you can start CryEngine and use all functions from this module
 
