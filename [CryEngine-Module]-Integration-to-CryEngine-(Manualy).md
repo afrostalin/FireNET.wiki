@@ -1,6 +1,6 @@
 * Go to `FireNET\3rd\bin\windows\integrators\cryengine\cryengine_integrator` and copy `PluginLoader` folder
 
-![](https://pp.vk.me/c626219/v626219053/34a97/tLbGnowECek.jpg)
+![](https://pp.vk.me/c626219/v626219053/34ab7/b5eauVnTAp0.jpg)
 
 * Go to `CRYENGINE\Code\GameSDK\GameDll` and paste this folder
 
