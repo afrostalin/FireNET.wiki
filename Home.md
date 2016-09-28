@@ -26,7 +26,9 @@
 
 **2.2. Using**
 
-* [Integration to CryEngine](https://github.com/afrostalin/FireNET/wiki/%5BCryEngine-Module%5D-Integration-to-CryEngine)
+* [Integration to CryEngine (Manualy)](https://github.com/afrostalin/FireNET/wiki/%5BCryEngine-Module%5D-Integration-to-CryEngine-(Manualy))
+
+* [Integration to CryEngine (Automatic)](https://github.com/afrostalin/FireNET/wiki/%5BCryEngine-Module%5D-Integration-to-CryEngine-(Manualy))
 
 **2.3. Other**
 
