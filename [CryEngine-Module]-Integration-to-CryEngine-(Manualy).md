@@ -4,7 +4,7 @@
 
 * Go to `CRYENGINE\Code\GameSDK\GameDll` and paste this folder
 
-![](https://pp.vk.me/c626431/v626431187/2dc3f/7G-Ak2szLtI.jpg)
+![](https://pp.vk.me/c626219/v626219053/34acf/nXYwXdEqIgE.jpg)
 
 * Open `gamedllsdk.waf_files`
 
