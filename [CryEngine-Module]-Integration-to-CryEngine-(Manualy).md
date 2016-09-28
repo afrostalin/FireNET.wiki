@@ -1,4 +1,4 @@
-* Go to `FireNET\src\modules\cryengine\src` and copy `PluginLoader` folder
+* Go to `FireNET\3rd\bin\windows\integrators\cryengine\cryengine_integrator` and copy `PluginLoader` folder
 
 ![](https://pp.vk.me/c626431/v626431187/2dc36/WiVe9sYw_xA.jpg)
 
@@ -33,7 +33,7 @@
 
 * Rebuild your CryGameSDK project
 
-* Go to `FireNET\3rd\bin\windows\cryengine_fix` and copy with replace all dlls to `CryEngine/bin/win_x64` folder
+* Go to `FireNET\3rd\bin\windows\integrators\cryengine\cryengine_integrator\CryEngineFix` and copy with replace all dlls to `CryEngine\bin\win_x64` folder
 
 ![](https://pp.vk.me/c626431/v626431187/2dc78/tL4G3gDh6mI.jpg)
 
