@@ -1,6 +1,6 @@
 * Go to `FireNET\3rd\bin\windows\integrators\cryengine\cryengine_integrator` and copy `PluginLoader` folder
 
-![](https://pp.vk.me/c626431/v626431187/2dc36/WiVe9sYw_xA.jpg)
+![](https://pp.vk.me/c626219/v626219053/34a97/tLbGnowECek.jpg)
 
 * Go to `CRYENGINE\Code\GameSDK\GameDll` and paste this folder
 
@@ -35,7 +35,7 @@
 
 * Go to `FireNET\3rd\bin\windows\integrators\cryengine\cryengine_integrator\CryEngineFix` and copy with replace all dlls to `CryEngine\bin\win_x64` folder
 
-![](https://pp.vk.me/c626431/v626431187/2dc78/tL4G3gDh6mI.jpg)
+![](https://pp.vk.me/c626219/v626219053/34aa0/K1AuVJv07XI.jpg)
 
 * Go to `FireNET\bin\WIN64\_modules\cryengine\release` and copy Online.dll to you bin folder (example GameSDK/bin/win_x64)
 
