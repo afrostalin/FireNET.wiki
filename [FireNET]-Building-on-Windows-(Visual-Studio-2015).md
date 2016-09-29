@@ -15,7 +15,7 @@
 ![](https://pp.vk.me/c631227/v631227187/47186/uXpbgqNhs9c.jpg)
 ![](https://pp.vk.me/c631227/v631227187/4718d/6Zk4PczZVbA.jpg)
 
-* Set paths to QT includes in project settings
+* Set paths to QT includes in project settings (Or use automatic project configurator [WIKI](https://github.com/afrostalin/FireNET/wiki/%5BTools%5D-Project-configurator-(Only-for-Windows-and-VS2015)))
 
 ![](https://pp.vk.me/c631227/v631227187/4719d/wTH99N7X-98.jpg)
 
