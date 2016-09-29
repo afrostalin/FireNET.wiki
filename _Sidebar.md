@@ -38,4 +38,4 @@
 
 # Tools
 
-* [Project configuratoy](https://github.com/afrostalin/FireNET/wiki/%5BTools%5D-Project-configurator-(Only-for-Windows-and-VS2015))
+* [Project configurator](https://github.com/afrostalin/FireNET/wiki/%5BTools%5D-Project-configurator-(Only-for-Windows-and-VS2015))
