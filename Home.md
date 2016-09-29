@@ -35,3 +35,7 @@
 * [Flow graph nodes](https://github.com/afrostalin/FireNET/wiki/%5BCryEngine-Module%5D-Flowgraph-nodes)
 * [UI events](https://github.com/afrostalin/FireNET/wiki/%5BCryEngine-Module%5D-UI-events)
 * [Console variables and commands](https://github.com/afrostalin/FireNET/wiki/%5BCryEngine-Module%5D-Console-variables-and-commands)
+
+# Tools
+
+* [Project configurator](https://github.com/afrostalin/FireNET/wiki/%5BTools%5D-Project-configurator-(Only-for-Windows-and-VS2015))
