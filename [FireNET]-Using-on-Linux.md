@@ -1,2 +1,3 @@
-cd bin/linux/release
-./FireNET.sh
+`cd bin/linux/release`
+
+`./FireNET.sh`
