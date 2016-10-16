@@ -1,1 +1,2 @@
-Using on linux
+cd bin/linux/release
+./FireNET.sh
