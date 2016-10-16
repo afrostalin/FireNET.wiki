@@ -4,7 +4,7 @@
 * `sv_port = 3322` - set server port 
 * `sv_admin = admin` - set administator login for remote administration
 * `sv_adminPassword = qwerty` - set password for remote administration
-* `sv_loglevel = 0` - set log level (0 - only main info and errors, 1 - main info, warnings, errors, 2 - all info)
+* `sv_loglevel = 2` - set log level (1 - info, warnings and errors; 2 - all)
 * `sv_maxplayers = 1000` - set maximum player connections to master server
 * `sv_maxservers = 100` - set maximum game servers connections to master server
 * `sv_maxthreads = 4` - set maximun thread count (Physical CPU count)
