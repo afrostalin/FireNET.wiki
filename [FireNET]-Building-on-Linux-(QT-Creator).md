@@ -1,4 +1,4 @@
-* Before compiling you need setup
+* Before compiling you need install
 
 `$ sudo apt-get install g++`
 
@@ -6,7 +6,7 @@
 
 `$ sudo apt-get install openssh-client`
 
-Also you need setup QT 5.7.0 for Linux
+Also you need install QT 5.7.0 for Linux
 
 * Open FireNET.pro
 
