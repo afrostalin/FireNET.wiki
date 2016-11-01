@@ -4,6 +4,8 @@
 
 `firenet_port = 3322` - set FireNET port
 
+`firenet_timeout = 3` - set FireNET timeout
+
 # Console commands : 
 
 `firenet_connect` - connect to FireNET
