@@ -45,5 +45,3 @@
 * `send_console_command "r_displayinfo 1"` - Send console command to all connected players
 * `players` - Get players list
 * `servers` - Get game server list
-* `quit` - Shutdown server
-
