@@ -1,25 +1,19 @@
 # Preparation
 
 * **Go to** `FireNET/src/modules/cryengine/includes` **and copy files from folder to** `CryEngine/Code/SDKs/FireNET` **folder (you need create it)**
-
 * **Go to** `CryEngine/Code/GameSDK/GameDll/` **and open** `wscript` **(e.g. with Notepad++)**
-
 * **Update includes to** `[ '.',  Path('Code/CryEngine/CryAction'), Path('Code/SDKs/FireNET'),],`
-
 * **Go to CryEngine folder and start** `cry_waf.exe` **Regenerate uber files and solution**
 
 # GameStartup.cpp
 
 * **Open** `CryEngine.sln` **and go to** `Startup Files` **Open** `GameStartup.cpp`
-
 * **Add FireNET include**
 ```
 // FireNET module loader
 #include <FireNET_impl.h>
 ```
-
 * **Find** `int CGameStartup::Run( const char * autoStartLevelName )` **function**
-
 * **Replace** `gEnv->pConsole->ExecuteString("exec server.cfg");` **to** 
 ```
 #if defined(DEDICATED_SERVER)
@@ -32,23 +26,18 @@
 # Game.cpp
 
 * **Go to** `GameFiles` **and open** `Game.cpp`
-
 * **Add FireNET include**
 ```
 // FireNET module loader
 #include <FireNET_impl.h>
 ```
-
 * **Find** `bool CGame::Init(IGameFramework* pFramework)` **function**
-
 * **Add after** `InlineInitializationProcessing("CGame::Init");` **this lines :**
 ```
 // FireNET loader
 FireNET::InitFireNETModule();
 ```
-
 * **Find** `void CGame::RegisterGameFlowNodes()` **function**
-
 * **Add after** `CAutoRegFlowNodeBase* pFactory = CAutoRegFlowNodeBase::m_pFirst;` **this lines :** 
 ```
 // FireNET loader
@@ -58,26 +47,19 @@ FireNET::RegisterFlowNodes();
 # EquipmentLoadout.h + EquipmentLoadout.cpp
 
 * **Go to** `Multiplayer/GameRules` **and open** `EquipmentLoadout.h`
-
 * **Find** `int  GetItemIndexFromName(const char *name);` 
-
 * **Add new function after it :** 
 ```
 // Get model index for FireNET loadout
 uint8 GetModelIndexFromName(const char* name);
 ```
-
 * **Open** `EquipmentLoadout.cpp`
-
 * **Add FireNET include**
-
 ```
 // FireNET module loader
 #include <FireNET_impl.h>
 ```
-
 * **Find** `void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::EquipmentLoadoutParams &params)` **function**
-
 * **Replace code to :**
 ```
 void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::EquipmentLoadoutParams &params)
@@ -127,9 +109,7 @@ void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::Equi
 	}
 }
 ```
-
 * **Find** `void CEquipmentLoadout::LoadDefaultEquipmentPackages()` **function**
-
 * **Add in start function new code :** 
 ```
 // Loading FireNET loadout
@@ -174,8 +154,7 @@ void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::Equi
 		CryWarning(VALIDATOR_MODULE_GAME, VALIDATOR_ERROR, TITLE "Failed load FireNET multiplayer loadout. Can't root (%s)", m_FireNETLoadout);
 	}
 ```
-
-* **Add new function :**
+* **Add new function realisation :**
 ```
 // Get model index for FireNET loadout
 uint8 CEquipmentLoadout::GetModelIndexFromName(const char * name)
@@ -191,7 +170,6 @@ uint8 CEquipmentLoadout::GetModelIndexFromName(const char * name)
 	return MP_MODEL_INDEX_DEFAULT;
 }
 ```
-
 * **Update** `uint8 CEquipmentLoadout::AddModel( const char *pModelName )` **function :** 
 ```
 uint8 CEquipmentLoadout::AddModel( const char *pModelName )
@@ -226,7 +204,6 @@ uint8 CEquipmentLoadout::AddModel( const char *pModelName )
 # GameUserPackets.h
 
 * **Go to** `Multiplayer/Network/Lobby` **and open** `GameUserPackets.h`
-
 * **Add new enum before** `eGUPD_End`
 ```
 eGUPD_FireNET_SetUID,                             // Set FireNET profile uid for player
@@ -247,7 +224,6 @@ uint32 m_firenet_uid;
 # GameLobby.h + GameLobby.cpp
 
 * **Go to** `Multiplayer/Network/Lobby` **and open** `GameLobby.h`
-
 * **Find** `CryUserID GetUserIDFromChannelID(int channelId);` **function and add new function after it**
 ```
 // Get FireNET uid by channel id
@@ -296,7 +272,6 @@ case eGUPD_FireNET_SetUID:
 		break;
 	}
 ```
-
 * **Find** `void CGameLobby::ReadPacket(SCryLobbyUserPacketData** ppPacketData)` **function and add new case :** 
 ```
 // Read FireNET SetUID packet
@@ -322,3 +297,24 @@ case eGUPD_FireNET_SetUID:
 		break;
 	}
 ```
+* **Add new function realisation**
+```
+// Get FireNET uid by channel id
+int CGameLobby::GetFireNETuid(int channelId)
+{
+	int firenet_uid = 0;
+
+	CryUserID playerId = GetUserIDFromChannelID(channelId);
+	SSessionNames::SSessionName *pPlayer = m_nameList.GetSessionNameByUserId(playerId);
+
+	if (pPlayer)
+		firenet_uid = pPlayer->m_firenet_uid;
+
+	CryLog(TITLE "Get FireNET uid by channel id (%d). FireNET uid = %d", channelId, firenet_uid);
+
+	return firenet_uid;
+}
+```
+# Finish
+
+Compile you game dll in gamesdk and gamesdk_server mode
