@@ -76,9 +76,9 @@ uint8 GetModelIndexFromName(const char* name);
 #include <FireNET_impl.h>
 ```
 
-* **Find** `void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::EquipmentLoadoutParams &params)` function
+* **Find** `void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::EquipmentLoadoutParams &params)` **function**
 
-* Replace code to : 
+* **Replace code to :**
 ```
 void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::EquipmentLoadoutParams &params)
 {
@@ -225,6 +225,24 @@ uint8 CEquipmentLoadout::AddModel( const char *pModelName )
 
 # GameUserPackets.h
 
+* **Go to** `Multiplayer/Network/Lobby` **and open** `GameUserPackets.h`
+
+* **Add new enum before** `eGUPD_End`
+```
+eGUPD_FireNET_SetUID,                             // Set FireNET profile uid for player
+
+eGUPD_End
+};
+```
+
 # SessionNames.h
+
+* **Go to** `Multiplayer/Network/Lobby` **and open** `SessionNames.h`
+
+* **Find** `SSessionName` **structure and add new parameter after** `CryUserID m_userId;`
+```
+// FireNET uid
+uint32 m_firenet_uid;
+```
 
 # GameLobby.h + GameLobby.cpp
