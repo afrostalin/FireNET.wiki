@@ -238,7 +238,6 @@ eGUPD_End
 # SessionNames.h
 
 * **Go to** `Multiplayer/Network/Lobby` **and open** `SessionNames.h`
-
 * **Find** `SSessionName` **structure and add new parameter after** `CryUserID m_userId;`
 ```
 // FireNET uid
@@ -246,3 +245,80 @@ uint32 m_firenet_uid;
 ```
 
 # GameLobby.h + GameLobby.cpp
+
+* **Go to** `Multiplayer/Network/Lobby` **and open** `GameLobby.h`
+
+* **Find** `CryUserID GetUserIDFromChannelID(int channelId);` **function and add new function after it**
+```
+// Get FireNET uid by channel id
+int GetFireNETuid(int channelId);
+```
+* **Open** `GameLobby.cpp`
+* **Find** `void CGameLobby::EnterState(ELobbyState prevState, ELobbyState newState)` **function and add to end** `case eLS_JoinSession:` **this lines (before break) :** 
+```
+// FireNET send uid to server
+if (!m_server)
+{
+     SendPacket(eGUPD_FireNET_SetUID);
+}
+```
+* **Find** `void CGameLobby::SendPacket(GameUserPacketDefinitions packetType, SCryMatchMakingConnectionUID connectionUID /*=CryMatchMakingInvalidConnectionUID*/)` **function and add new case :** 
+```
+case eGUPD_FireNET_SetUID:
+	{
+		const uint32 MaxBufferSize = CryLobbyPacketHeaderSize + CryLobbyPacketConnectionUIDSize + CryLobbyPacketUINT32Size;
+
+		if (packet.CreateWriteBuffer(MaxBufferSize))
+		{
+			uint32 firenetUID = 0;
+
+			firenetUID = gFireNET->GetUID();
+
+			CryLog(TITLE "Creating packet eGUPD_FireNET_SetUID. FireNET uid = %d", firenetUID);
+
+			SCryMatchMakingConnectionUID localConnection;
+
+			if (m_nameList.Size() > 0)
+			{
+				SSessionNames::SSessionName &localPlayer = m_nameList.m_sessionNames[0];
+				localConnection = localPlayer.m_conId;
+			}
+			else
+			{
+				localConnection = CryMatchMakingInvalidConnectionUID;
+			}
+
+			packet.StartWrite(packetType, true);
+			packet.WriteConnectionUID(localConnection);
+			packet.WriteUINT32(firenetUID);
+		}
+
+		break;
+	}
+```
+
+* **Find** `void CGameLobby::ReadPacket(SCryLobbyUserPacketData** ppPacketData)` **function and add new case :** 
+```
+// Read FireNET SetUID packet
+	case eGUPD_FireNET_SetUID:
+	{
+		CryLog(TITLE "Reading eGUPD_FireNET_SetUID packet");
+
+		auto conId = pPacket->ReadConnectionUID();
+		uint32 firenetUID = pPacket->ReadUINT32();
+
+		int playerIndex = m_nameList.Find(conId);
+		if (playerIndex == SSessionNames::k_unableToFind)
+		{
+			CryWarning(VALIDATOR_MODULE_GAME, VALIDATOR_WARNING, TITLE "eGUPD_FireNET_SetUID Packet telling about player who doesn't exist yet, uid=%u", conId.m_uid);
+			playerIndex = m_nameList.Insert(CryUserInvalidID, conId, "", NULL, false);
+		}
+
+		CryLog(TITLE "Connection uid = %d, profile uid = %d", conId.m_uid, firenetUID);
+		m_nameList.m_sessionNames[playerIndex].m_firenet_uid = firenetUID;
+
+		gFireNET->GetProfile(firenetUID);
+
+		break;
+	}
+```
