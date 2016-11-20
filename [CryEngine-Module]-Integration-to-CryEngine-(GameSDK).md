@@ -8,13 +8,13 @@
 
 * Open CryEngine.sln and go to "Startup Files". Open GameStartup.cpp
 
-* Add FireNET include to GameStartup.cpp
+* Add FireNET include
 
 `// FireNET module loader`
 
 `#include <FireNET_impl.h>`
 
-* Find `int CGameStartup::Run( const char * autoStartLevelName )` 
+* Find `int CGameStartup::Run( const char * autoStartLevelName )` function
 
 * Replace `gEnv->pConsole->ExecuteString("exec server.cfg");` to 
 
@@ -27,3 +27,25 @@
 	gEnv->pConsole->ExecuteString("exec client.cfg");
 
 `#endif`
+
+* Go to "GameFiles" and open Game.cpp
+
+* Add FireNET include
+
+`// FireNET module loader`
+
+`#include <FireNET_impl.h>`
+
+* Find `bool CGame::Init(IGameFramework* pFramework)` function
+
+* Add after `InlineInitializationProcessing("CGame::Init");` this lines : 
+
+`// FireNET loader`
+`FireNET::InitFireNETModule();`
+
+* Find `void CGame::RegisterGameFlowNodes()` function
+
+* Add after `CAutoRegFlowNodeBase* pFactory = CAutoRegFlowNodeBase::m_pFirst;` this lines : 
+
+`// FireNET loader`
+`FireNET::RegisterFlowNodes();`
