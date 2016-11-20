@@ -1,3 +1,9 @@
+# For start
+
+**This instruction help you to integrate FireNET module to CryEngine GameSDK project.**
+**If you have clean game dll without any changes you can copy complete files from** `FireNET/tools/CryEngineFix/Code` **and compile game dll.**
+**If you have custom dll you need integrate FireNET manualy. See full instruction.**
+
 # Preparation
 
 * **Go to** `FireNET/src/modules/cryengine/includes` **and copy files from folder to** `CryEngine/Code/SDKs/FireNET` **folder (you need create it)**
@@ -317,4 +323,4 @@ int CGameLobby::GetFireNETuid(int channelId)
 ```
 # Finish
 
-Compile you game dll in gamesdk and gamesdk_server mode
+**Compile you game dll in** `gamesdk` **and** `gamesdk_server` **mode**
