@@ -1,3 +1,5 @@
+# Preparation
+
 * **Go to** `FireNET/src/modules/cryengine/includes` **and copy files from folder to** `CryEngine/Code/SDKs/FireNET` **folder (you need create it)**
 
 * **Go to** `CryEngine/Code/GameSDK/GameDll/` **and open** `wscript` **(e.g. with Notepad++)**
@@ -5,6 +7,8 @@
 * **Update includes to** `[ '.',  Path('Code/CryEngine/CryAction'), Path('Code/SDKs/FireNET'),],`
 
 * **Go to CryEngine folder and start** `cry_waf.exe` **Regenerate uber files and solution**
+
+# GameStartup.cpp
 
 * **Open** `CryEngine.sln` **and go to** `Startup Files` **Open** `GameStartup.cpp`
 
@@ -28,6 +32,8 @@
 
 `#endif`
 
+# Game.cpp
+
 * **Go to** `GameFiles` **and open** `Game.cpp`
 
 * **Add FireNET include**
@@ -49,3 +55,11 @@
 
 `// FireNET loader`
 `FireNET::RegisterFlowNodes();`
+
+# EquipmentLoadout.h + EquipmentLoadout.cpp
+
+# GameUserPackets.h
+
+# SessionNames.h
+
+# GameLobby.h + GameLobby.cpp
