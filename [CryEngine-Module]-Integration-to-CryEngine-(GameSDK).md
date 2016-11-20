@@ -38,7 +38,7 @@
 
 * **Find** `bool CGame::Init(IGameFramework* pFramework)` **function**
 
-* **Add after** `InlineInitializationProcessing("CGame::Init");` **this lines : **
+* **Add after** `InlineInitializationProcessing("CGame::Init");` **this lines :**
 
 `// FireNET loader`
 `FireNET::InitFireNETModule();`
