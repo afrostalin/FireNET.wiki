@@ -128,6 +128,101 @@ void CEquipmentLoadout::SvSetClientLoadout(int channelId, const CGameRules::Equi
 }
 ```
 
+* **Find** `void CEquipmentLoadout::LoadDefaultEquipmentPackages()` **function**
+
+* **Add in start function new code :** 
+```
+// Loading FireNET loadout
+	CryLog(TITLE "Loading multiplayer loadout...");
+	const char* m_FireNETLoadout = "Scripts/FireNET/MultiplayerLoadout.xml";
+	XmlNodeRef loadoutRoot = gEnv->pSystem->LoadXmlFromFile(m_FireNETLoadout);
+	if (loadoutRoot)
+	{
+		if (!stricmp(loadoutRoot->getTag(), "Loadout"))
+		{
+			int childCount = loadoutRoot->getChildCount();
+
+			for (int i = 0; i < childCount; ++i)
+			{
+				XmlNodeRef childXml = loadoutRoot->getChild(i);
+				const char *pTag = childXml->getTag();
+
+				// Load characters
+				if (!stricmp(pTag, "Character"))
+				{
+					const char* fileModel = childXml->getAttr("name");
+					CryLog(TITLE "Add loadout character (%s)", fileModel);
+					AddModel(fileModel);
+				}
+
+				if (!stricmp(pTag, "Weapon"))
+				{
+					const char* fileModel = childXml->getAttr("name");
+					CryLog(TITLE "Add loadout weapon (%s)", fileModel);
+				}		
+			}
+
+			CryLog(TITLE "Multiplayer loadout loaded. All (%d)", childCount);
+		}
+		else
+		{
+			CryWarning(VALIDATOR_MODULE_GAME, VALIDATOR_ERROR, TITLE "Failed load FireNET multiplayer loadout. Can't get <Loadout> tag (%s)", m_FireNETLoadout);
+		}
+	}
+	else
+	{
+		CryWarning(VALIDATOR_MODULE_GAME, VALIDATOR_ERROR, TITLE "Failed load FireNET multiplayer loadout. Can't root (%s)", m_FireNETLoadout);
+	}
+```
+
+* **Add new function :**
+```
+// Get model index for FireNET loadout
+uint8 CEquipmentLoadout::GetModelIndexFromName(const char * name)
+{
+	for (int i = 0; i < m_modelNames.size(); ++i)
+	{
+		if (!stricmp(m_modelNames[i].c_str(), name))
+		{
+			return (uint8)i;
+		}
+	}
+
+	return MP_MODEL_INDEX_DEFAULT;
+}
+```
+
+* **Update** `uint8 CEquipmentLoadout::AddModel( const char *pModelName )` **function :** 
+```
+uint8 CEquipmentLoadout::AddModel( const char *pModelName )
+{
+	uint8 index = MP_MODEL_INDEX_DEFAULT;
+	int numKnownModels = m_modelNames.size();
+	for (int i = 0; i < numKnownModels; ++ i)
+	{
+		if (!stricmp(m_modelNames[i].c_str(), pModelName))
+		{
+			index = (uint8)i;
+			return index;
+		}
+	}
+	if (index == MP_MODEL_INDEX_DEFAULT)
+	{
+#ifndef _RELEASE
+		if (m_modelNames.size() == (MP_MODEL_INDEX_DEFAULT - 1))
+		{
+			CryFatalError("Too many player models");
+		}
+#endif
+		m_modelNames.push_back(pModelName);
+		index = m_modelNames.size() - 1;
+
+		CryLog(TITLE "Add model (%s) with index (%d)", pModelName, index);
+	}
+	return index;
+}
+```
+
 # GameUserPackets.h
 
 # SessionNames.h
