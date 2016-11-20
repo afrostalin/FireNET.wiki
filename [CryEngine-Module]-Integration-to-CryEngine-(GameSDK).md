@@ -1,8 +1,8 @@
 # For start
 
 **This instruction help you to integrate FireNET module to CryEngine GameSDK project.**
-**If you have clean game dll without any changes you can copy complete files from** `FireNET/tools/CryEngineFix/Code` **and compile game dll.**
-**If you have custom dll you need integrate FireNET manualy. See full instruction.**
+**If you have clean game dll without any changes you can copy complete files from** `FireNET/tools/CryEngineFix` **and compile game dll.**
+**If you have custom dll you need integrate FireNET manualy. See full instruction below**
 
 # Preparation
 
@@ -10,6 +10,7 @@
 * **Go to** `CryEngine/Code/GameSDK/GameDll/` **and open** `wscript` **(e.g. with Notepad++)**
 * **Update includes to** `[ '.',  Path('Code/CryEngine/CryAction'), Path('Code/SDKs/FireNET'),],`
 * **Go to CryEngine folder and start** `cry_waf.exe` **Regenerate uber files and solution**
+* **Go to** `FireNET/tools/CryEngineFix` **and copy** `bin/win_x64` **and** `bin/win_x64_dedicated` **folder to your cryengine folder with replace all files**
 
 # GameStartup.cpp
 
