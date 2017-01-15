@@ -38,6 +38,7 @@
 # Network settings
 
 * `bUseGlobalChat = false` - Enable/Disable global chat
+* `bUsePacketDebug = false` - Enable/Disable packet debugging
 
 # Server commands for remote server administration
 * `status` - Get full server status
