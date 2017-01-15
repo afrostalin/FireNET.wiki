@@ -1,8 +1,8 @@
-* Open cmd.exe and go to `FireNET\3rd\bin\windows\openssl\bin`
+* Open cmd.exe and go to `FireNET\tools\openssl\bin`
 
 ![](https://pp.vk.me/c626431/v626431187/2dca8/CszK-kYHJR4.jpg)
 
-* Type `set OPENSSL_CONF=C:\afrostalin\FireNET\FireNET\3rd\bin\windows\openssl\bin\openssl.cfg` (CHANGE PATH)
+* Type `set OPENSSL_CONF=C:\afrostalin\FireNET\tools\bin\windows\openssl\bin\openssl.cfg` (CHANGE PATH)
 
 ![](https://pp.vk.me/c626431/v626431187/2dcb0/qn8GaRHxy0U.jpg)
 
