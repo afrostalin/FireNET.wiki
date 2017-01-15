@@ -1,11 +1,9 @@
-* Go to `FireNET\3rd\bin\windows\redis` and start `redis-server.exe`
+* [Download redis for Windows] (https://github.com/MSOpenTech/redis) and start `redis-server.exe`
 
-![](https://pp.vk.me/c626431/v626431187/2dc1e/-HZmhrilcWQ.jpg)
+![](https://pp.vk.me/c637116/v637116053/317d3/BpI2PonGclU.jpg)
 
-* Go to `FireNET\bin\WIN64\release` and start `FireNET.exe`
+* Go to `FireNET/bin/WIN64/release` and start `FireNET.exe`
 
-![](https://pp.vk.me/c626431/v626431187/2dc25/FPxiBuRwgDY.jpg)
+![](https://pp.vk.me/c637116/v637116053/317da/B4xgH0o_iHs.jpg)
 
-* Connect to server with `SimpleClient.exe` or your game (See simple MMO FPS)
-
-![](https://pp.vk.me/c626431/v626431187/2dc2f/lJ6bZoCXKek.jpg)
+![](https://pp.vk.me/c637116/v637116053/317e3/R_p8mk1iuDI.jpg)
