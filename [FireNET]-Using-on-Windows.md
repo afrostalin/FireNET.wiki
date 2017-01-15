@@ -7,3 +7,5 @@
 ![](https://pp.vk.me/c637116/v637116053/317da/B4xgH0o_iHs.jpg)
 
 ![](https://pp.vk.me/c637116/v637116053/317e3/R_p8mk1iuDI.jpg)
+
+* Connect to FireNet by you game
