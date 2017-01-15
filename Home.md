@@ -17,7 +17,3 @@
 
 * [Console variables and commands](https://github.com/afrostalin/FireNET/wiki/%5BFireNET%5D-Console-variables-and-commands)
 * [Creating SSL keys](https://github.com/afrostalin/FireNET/wiki/%5BFireNET%5D---Creating-SSL-keys)
-
-# Tools
-
-* [Project configurator (DEPRICATED)](https://github.com/afrostalin/FireNET/wiki/%5BTools%5D-Project-configurator-(Only-for-Windows-and-VS2015))
