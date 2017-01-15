@@ -2,7 +2,7 @@
 
 * Open FireNET.pro
 
-![](https://pp.vk.me/c631227/v631227187/47155/XdzgpV8tuxc.jpg)
+![](https://pp.vk.me/c637116/v637116053/317c3/LkNQIkeI-5M.jpg)
 
 * Configure project
 
@@ -10,4 +10,4 @@
 
 * Select Debug or Release build type and build project
 
-![](https://pp.vk.me/c631227/v631227187/47168/xhc8b0ql6sc.jpg)
+![](https://pp.vk.me/c637116/v637116053/317ca/Cw5w1Nxs7hQ.jpg)
