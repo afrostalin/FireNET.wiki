@@ -1,27 +1,30 @@
 # Server variables
 
-* `sv_ip = 127.0.0.1` - Set server ip address (**WARNING** : YOU NEED UPDATE YOU SSL KEY FOR THIS OPERATION)
-* `sv_port = 3322` - Set server port 
-* `sv_root_user = administrator` - Set administator login for remote administration
-* `sv_root_password = qwerty` - Set password for remote administration
-* `sv_log_level = 2` - Set log level (1 - info, warnings and errors; 2 - debug)
-* `sv_max_players = 1` - Set maximum player connections to master server
-* `sv_max_servers = 1` - Set maximum game servers connections to master server
-* `sv_thread_count = 1` - Set maximun thread count (Physical CPU count)
+* `sv_ip = 127.0.0.1` - Main server ip address (**WARNING** : Yon need update ssl keys for updating this variabe)
+* `sv_port = 3322` - Main server port 
+* `sv_file_log_level = 1` - Log level for control debugging messages in log file [0-1]
+* `sv_ui_log_level = 2` - Log level for control debugging messages in UI [0-2]
+* `sv_thread_count = 1` - Main server thread count for thread pooling
+* `sv_max_players = 1000` - Maximum players count for connection
+* `sv_max_servers = 10` - Maximum game servers count for connection
 
 # Remote server variables
 
-* `remote_server_port = 64000` - Set remote server port 
+* `remote_root_user = administrator` - Remote admin login
+* `remote_root_password = qwerty` - Remote admin password
+* `remote_server_port = 64000` - Remote server port
 
 # Server work mode
 
-* `db_mode = Redis` - Set database for server using (Redis, MySql, Redis+MySql)
-* `auth_mode = Default` - Set authorization mode (Default, HTTP)
+* `db_mode = Redis` - Database mode [Redis, MySql, Redis+MySql]
+* `auth_mode = Default` - Authorization mode [Default, HTTP]
+* `stress_mode = false` - Changes server settings to work with stress test
 
 # Redis settings
 
-* `redis_ip = 127.0.0.1` - Redis server ip adress
-* `dredis_bg_saving = false` - Enable/disable Redis background saving (Automatic enabled when you use Redis+MySql)
+* `redis_ip = 127.0.0.1` - Redis database ip adress
+* `redis_port = 6379` - Redis database port
+* `redis_bg_saving = false` - Use redis background saving (Automatic enabled when you use Redis+MySql)
 
 # MySql settings
 * `mysql_host = 127.0.0.1` - MySql server ip adress
