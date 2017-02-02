@@ -2,7 +2,7 @@
 
 ![](https://pp.vk.me/c637116/v637116053/317d3/BpI2PonGclU.jpg)
 
-* Go to `FireNET/bin/WIN64/release` and start `FireNET.exe`
+* Go to `FireNET/bin/Windows/Release` and start `FireNET.exe`
 
 ![](https://pp.vk.me/c637116/v637116053/317da/B4xgH0o_iHs.jpg)
 
