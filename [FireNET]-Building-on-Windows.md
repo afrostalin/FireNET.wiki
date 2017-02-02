@@ -1,6 +1,3 @@
-# Requirement
-* C++11
-
 # Compiling
 This documentation aims to provide the building steps for a Windows environment containing the following tools:
 * Appropriate terminal/shell
