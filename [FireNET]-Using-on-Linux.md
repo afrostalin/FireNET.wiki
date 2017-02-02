@@ -10,7 +10,7 @@
 
 * Start FireNET
 
-`$ cd bin/linux/release`
+`$ cd bin/unix/release`
 
 `$ ./FireNET.sh`
 
