@@ -21,3 +21,8 @@ cmake .. -G "Visual Studio 14 2015 Win64"
 This will generate a `FireNET.sln` file (that is, a Visual Studio solution).
 * Open this file with Visual Studio.
 * Build the solution in the configuration (Debug, Release, ...) of your choice.
+
+# After compiling
+* Go to FireNET/tools and run "BuildDeployer"
+* Set system name and build type
+* After deployment close "BuildDeployer"
