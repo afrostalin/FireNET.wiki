@@ -23,3 +23,11 @@ This will generate a `FireNET.sln` file (that is, a Visual Studio solution).
 * Go to FireNET/tools and run "BuildDeployer"
 * Set system name and build type
 * After deployment close "BuildDeployer"
+
+# Qt Creator
+Also you can find Qt creator project file and use it for compile : 
+`FireNET/FireNET.pro`
+`FireNET/src/tools/auto_test/AutoTest.pro`
+`FireNET/src/tools/build_update/BuildUpdater.pro`
+`FireNET/src/tools/build_deployer/BuildDeployer.pro`
+`FireNET/src/tools/remote_admin_panel/RemoteAdminPanel.pro`
