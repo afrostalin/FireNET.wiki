@@ -13,3 +13,13 @@ cmake ..
 # Build the library
 make
 ```
+
+# Qt Creator
+Also you can find Qt creator project file and use it for compile : 
+```
+FireNET/FireNET.pro
+FireNET/src/tools/auto_test/AutoTest.pro
+FireNET/src/tools/build_update/BuildUpdater.pro
+FireNET/src/tools/build_deployer/BuildDeployer.pro
+FireNET/src/tools/remote_admin_panel/RemoteAdminPanel.pro
+```
