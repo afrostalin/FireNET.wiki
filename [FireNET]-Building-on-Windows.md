@@ -1,3 +1,6 @@
+# Before compiling
+* Go to 3rd folder and unpack 3rd.7z archive
+
 # Compiling
 This documentation aims to provide the building steps for a Windows environment containing the following tools:
 * Appropriate terminal/shell
