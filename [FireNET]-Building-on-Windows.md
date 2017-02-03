@@ -2,12 +2,6 @@
 * Go to 3rd folder and unpack 3rd.7z archive
 
 # Compiling
-This documentation aims to provide the building steps for a Windows environment containing the following tools:
-* Appropriate terminal/shell
-* Git (throw command-line)
-* CMake (throw command-line)
-* VS 2015+
-
 The FireNET is based on `cmake` for the compilation. In order to build the executable, you have to open a terminal and follow these steps:
 
 ```bash
