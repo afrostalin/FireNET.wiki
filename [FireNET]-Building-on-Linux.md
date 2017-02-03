@@ -1,3 +1,6 @@
+# Before compiling
+* Go to 3rd folder and unpack 3rd.7z archive
+
 # Compiling
 The FireNET is based on cmake for the compilation. In order to build the executable, you have to open a terminal and follow these steps:
 
